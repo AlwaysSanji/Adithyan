@@ -1,25 +1,21 @@
-# Adithyan Biju Portfolio
+# Adithyan T Biju — Portfolio
 
-A responsive static portfolio for Adithyan Biju, built with plain HTML, CSS, and JavaScript.
+A responsive static portfolio built with plain HTML, CSS, and JavaScript.
 
-## Local preview
+- **Live site (GitHub Pages):** `https://alwayssanji.github.io/Adithyan/`
+- **Email:** `adithyanbiju07@gmail.com`
 
-Open `index.html` directly in a browser, or serve this folder with any static file server. The page, navigation, project links, and responsive layout work locally. Netlify form delivery requires a deployed site.
+## Featured Projects
+- **Playwright Quick QA Audit CLI:** https://github.com/AlwaysSanji/playwright-quick-qa-audit *(built with AI-assisted engineering; 49 live startup sites audited)*
+- **Loan Prediction and Management System:** https://github.com/AlwaysSanji/loan_prediction_and_management *(85% accuracy, 0.82 ROC-AUC, Flask `<1s` inference)*
+- **Desktop File Organizer:** https://github.com/AlwaysSanji/DesktopAutomation *(8+ file types, 50+ files tested)*
 
-## Netlify form setup
+## Local Preview
+Open `index.html` directly or serve locally:
+```bash
+python -m http.server 8000
+```
 
-1. Deploy this folder to Netlify.
-2. Confirm the `contact` form appears under **Forms** in the Netlify dashboard.
-3. Add an email notification for the `contact` form and forward submissions to `adithyanbiju07@gmail.com`.
-4. Submit a real test message and confirm it reaches the inbox.
-
-The form includes Netlify's required `data-netlify` attribute, a honeypot field, browser validation, and a redirect to `thank-you.html` after a successful submission.
-
-## Portfolio content
-
-The portfolio content is based on the supplied resume. Replace or extend the project copy in `index.html` when additional work, screenshots, or repository details are ready.
-
-Project repositories:
-
-- Loan Prediction and Management System: https://github.com/AlwaysSanji/loan_prediction_and_management
-- Desktop File Organizer: https://github.com/AlwaysSanji/DesktopAutomation
+## Notes
+- Includes a `mailto:` contact link for GitHub Pages visitors, plus Netlify form attributes if deployed to Netlify.
+- Fixed the WhatsApp contact number to `+91 9383460399`.
